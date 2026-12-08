@@ -4,13 +4,13 @@ An offline-first Android app for field mapping and survey logging, built for gen
 
 ## Download
 
-You can download the `.apk` from the **Releases** panel on the right, or go straight to the [latest release]().
+You can download the `.apk` from the **Releases** panel on the right, or go straight to the [latest release](https://github.com/achyardimas2202-prog/DipMaps/releases/latest).
 
 Requires Android 7.0 (API 24) or higher.
 
 ## Installation
 
-1. Download the Dip Maps `.apk` file from the latest release.
+1. Download the Dip.Maps `.apk` file from the latest release.
 2. Open the file on your Android phone.
 3. If prompted, allow installing apps from unknown sources for your browser or file manager.
 4. Finish the installation and grant location and camera permissions when the app asks for them.
