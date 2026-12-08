@@ -10,7 +10,7 @@ Requires Android 7.0 (API 24) or higher.
 
 ## Installation
 
-1. Download the Dip.Maps.apk file from the latest release.
+1. Download `Dip.Maps.apk` from the latest release.
 2. Open the file on your Android phone.
 3. If prompted, allow installing apps from unknown sources for your browser or file manager.
 4. Finish the installation and grant location and camera permissions when the app asks for them.
