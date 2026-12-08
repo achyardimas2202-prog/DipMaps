@@ -27,6 +27,6 @@ The built-in field camera stamps coordinates, elevation, and azimuth onto photos
 
 Location access (with a foreground service so track recording keeps running when the screen turns off) and camera access are used for GPS tracking and geotagged photos. Internet access is only used if you switch to the OpenTopoMap base layer; all project records and imported maps stay stored locally on your device.
 
-#Download
+## Download
 
 ![Downloads](https://img.shields.io/github/downloads/achyardimas2202-prog/DipMaps/total)
